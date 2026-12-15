@@ -27,15 +27,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 6.81,
+      "value": 6.76,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S107737141",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 67,
     "latest_published_date": "2026-11-15"
@@ -66,15 +66,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 13.0,
+      "value": 13.04,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S30594836",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 46,
     "latest_published_date": "2026-10-14"
@@ -106,15 +106,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 12.95,
+      "value": 13.0,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S103253184",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 58,
     "latest_published_date": "2026-11-06"
@@ -147,18 +147,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.1,
+      "value": 5.12,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S195553305",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 42,
-    "latest_published_date": "2026-12-07"
+    "paper_count": 44,
+    "latest_published_date": "2026-12-09"
   },
   {
     "id": "annals-of-the-international-communication-association",
@@ -186,15 +186,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 11.84,
+      "value": 11.78,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S2764627845",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 73,
     "latest_published_date": "2026-11-07"
@@ -226,18 +226,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.43,
+      "value": 2.47,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S151949019",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 77,
-    "latest_published_date": "2026-11-30"
+    "paper_count": 79,
+    "latest_published_date": "2026-12-10"
   },
   {
     "id": "communication-monographs",
@@ -265,15 +265,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 3.06,
+      "value": 3.09,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S173776643",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 15,
     "latest_published_date": "2026-11-06"
@@ -304,15 +304,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.7,
+      "value": 2.83,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S68257882",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 24,
     "latest_published_date": "2026-12-03"
@@ -343,15 +343,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 1.47,
+      "value": 1.46,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S42986021",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 10,
     "latest_published_date": "2026-12-06"
@@ -383,18 +383,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 0.86,
+      "value": 0.87,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S4318504",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 51,
-    "latest_published_date": "2026-11-26"
+    "paper_count": 52,
+    "latest_published_date": "2026-12-10"
   },
   {
     "id": "journal-of-applied-communication-research",
@@ -422,15 +422,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.52,
+      "value": 2.55,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S18318442",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 23,
     "latest_published_date": "2026-11-22"
@@ -461,18 +461,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 1.46,
+      "value": 1.54,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S196029703",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 24,
-    "latest_published_date": "2026-11-20"
+    "paper_count": 25,
+    "latest_published_date": "2026-12-07"
   },
   {
     "id": "text-and-performance-quarterly",
@@ -506,12 +506,12 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S59699082",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 18,
-    "latest_published_date": "2026-11-25"
+    "paper_count": 20,
+    "latest_published_date": "2026-12-07"
   },
   {
     "id": "review-of-communication",
@@ -545,9 +545,9 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S99809581",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 17,
     "latest_published_date": "2026-12-01"
@@ -577,18 +577,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 10.09,
+      "value": 9.98,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S27211427",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 53,
-    "latest_published_date": "2026-11-18"
+    "paper_count": 56,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "communication-research",
@@ -616,15 +616,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 7.97,
+      "value": 8.0,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S28604305",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 109,
     "latest_published_date": "2026-11-30"
@@ -654,15 +654,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 9.11,
+      "value": 9.29,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S193040567",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 17,
     "latest_published_date": "2026-12-02"
@@ -692,18 +692,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 8.13,
+      "value": 8.17,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S88603889",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 265,
-    "latest_published_date": "2026-12-01"
+    "paper_count": 269,
+    "latest_published_date": "2026-12-09"
   },
   {
     "id": "information-communication-and-society",
@@ -730,18 +730,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 6.35,
+      "value": 6.34,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S70010600",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 162,
-    "latest_published_date": "2026-12-02"
+    "paper_count": 164,
+    "latest_published_date": "2026-12-10"
   },
   {
     "id": "digital-journalism",
@@ -768,18 +768,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 9.56,
+      "value": 9.57,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S2764497610",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 95,
-    "latest_published_date": "2026-12-03"
+    "paper_count": 98,
+    "latest_published_date": "2026-12-13"
   },
   {
     "id": "journalism",
@@ -805,18 +805,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 4.26,
+      "value": 4.3,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S111964278",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 316,
-    "latest_published_date": "2026-12-02"
+    "paper_count": 318,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "journalism-studies",
@@ -842,18 +842,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 6.47,
+      "value": 6.53,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S119437531",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 135,
-    "latest_published_date": "2026-12-02"
+    "paper_count": 138,
+    "latest_published_date": "2026-12-10"
   },
   {
     "id": "journalism-and-mass-communication-quarterly",
@@ -885,9 +885,9 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S20010350",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 168,
     "latest_published_date": "2026-12-03"
@@ -923,9 +923,9 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S153570774",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 66,
     "latest_published_date": "2026-11-18"
@@ -955,18 +955,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 6.08,
+      "value": 6.03,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S161861253",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 92,
-    "latest_published_date": "2026-12-03"
+    "paper_count": 94,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "public-opinion-quarterly",
@@ -993,15 +993,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.71,
+      "value": 5.6,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S135539873",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 132,
     "latest_published_date": "2026-12-02"
@@ -1031,18 +1031,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 6.62,
+      "value": 6.71,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S18522216",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 196,
-    "latest_published_date": "2026-12-04"
+    "paper_count": 197,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "international-journal-of-communication",
@@ -1068,15 +1068,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.07,
+      "value": 2.08,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S191319304",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 165,
     "latest_published_date": "2026-11-24"
@@ -1111,12 +1111,12 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S2764848433",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 82,
-    "latest_published_date": "2026-11-25"
+    "paper_count": 83,
+    "latest_published_date": "2026-12-09"
   },
   {
     "id": "social-media-and-society",
@@ -1148,9 +1148,9 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S2764570952",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 205,
     "latest_published_date": "2026-10-25"
@@ -1179,18 +1179,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 3.83,
+      "value": 3.85,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S108453729",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 339,
-    "latest_published_date": "2026-12-04"
+    "paper_count": 342,
+    "latest_published_date": "2026-12-13"
   },
   {
     "id": "journal-of-health-communication",
@@ -1216,18 +1216,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 3.89,
+      "value": 3.91,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S27931387",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 162,
-    "latest_published_date": "2026-12-05"
+    "paper_count": 168,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "science-communication",
@@ -1253,18 +1253,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 4.92,
+      "value": 4.91,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S30803906",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 116,
-    "latest_published_date": "2026-12-03"
+    "paper_count": 118,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "public-understanding-of-science",
@@ -1290,18 +1290,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.93,
+      "value": 5.91,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S124907306",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 112,
-    "latest_published_date": "2026-12-03"
+    "paper_count": 115,
+    "latest_published_date": "2026-12-12"
   },
   {
     "id": "environmental-communication",
@@ -1328,18 +1328,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.15,
+      "value": 5.16,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S46483713",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 76,
-    "latest_published_date": "2026-12-01"
+    "paper_count": 77,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "media-psychology",
@@ -1366,18 +1366,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.35,
+      "value": 5.38,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S97866008",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 54,
-    "latest_published_date": "2026-12-03"
+    "paper_count": 55,
+    "latest_published_date": "2026-12-11"
   },
   {
     "id": "journal-of-media-psychology",
@@ -1404,18 +1404,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.68,
+      "value": 2.71,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S167406155",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 86,
-    "latest_published_date": "2026-11-27"
+    "paper_count": 89,
+    "latest_published_date": "2026-12-11"
   },
   {
     "id": "cyberpsychology-behavior-and-social-networking",
@@ -1441,15 +1441,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.68,
+      "value": 5.77,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S118036144",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 178,
     "latest_published_date": "2026-12-02"
@@ -1478,18 +1478,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 3.65,
+      "value": 3.7,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S12430390",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 273,
-    "latest_published_date": "2026-12-07"
+    "paper_count": 274,
+    "latest_published_date": "2026-12-09"
   },
   {
     "id": "personal-relationships",
@@ -1515,18 +1515,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.88,
+      "value": 2.94,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S201186940",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 105,
-    "latest_published_date": "2026-11-29"
+    "paper_count": 108,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "journal-of-family-communication",
@@ -1552,18 +1552,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.38,
+      "value": 2.49,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S88239621",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 20,
-    "latest_published_date": "2026-12-01"
+    "paper_count": 21,
+    "latest_published_date": "2026-12-13"
   },
   {
     "id": "communication-quarterly",
@@ -1595,12 +1595,12 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S43587112",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 13,
-    "latest_published_date": "2026-12-03"
+    "paper_count": 15,
+    "latest_published_date": "2026-12-08"
   },
   {
     "id": "communication-studies",
@@ -1626,18 +1626,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.47,
+      "value": 2.48,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S4210190227",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 35,
-    "latest_published_date": "2026-12-06"
+    "paper_count": 36,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "western-journal-of-communication",
@@ -1663,15 +1663,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 1.27,
+      "value": 1.3,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S93133213",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 20,
     "latest_published_date": "2026-11-26"
@@ -1700,18 +1700,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 1.02,
+      "value": 1.04,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S2764635653",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 22,
-    "latest_published_date": "2026-11-15"
+    "paper_count": 23,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "journal-of-broadcasting-and-electronic-media",
@@ -1744,12 +1744,12 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S143982487",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 40,
-    "latest_published_date": "2026-11-29"
+    "paper_count": 41,
+    "latest_published_date": "2026-12-08"
   },
   {
     "id": "journal-of-advertising",
@@ -1775,18 +1775,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 14.03,
+      "value": 14.18,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S103311983",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 36,
-    "latest_published_date": "2026-12-03"
+    "paper_count": 38,
+    "latest_published_date": "2026-12-09"
   },
   {
     "id": "journal-of-advertising-research",
@@ -1811,18 +1811,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 4.53,
+      "value": 4.62,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S61992289",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 28,
-    "latest_published_date": "2026-12-02"
+    "paper_count": 30,
+    "latest_published_date": "2026-12-07"
   },
   {
     "id": "public-relations-review",
@@ -1848,15 +1848,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 7.36,
+      "value": 7.41,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S193575162",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 89,
     "latest_published_date": "2026-12-01"
@@ -1885,18 +1885,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 7.35,
+      "value": 7.39,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S75775641",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 17,
-    "latest_published_date": "2026-11-19"
+    "paper_count": 20,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "international-journal-of-strategic-communication",
@@ -1922,15 +1922,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.09,
+      "value": 5.11,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S136172864",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 40,
     "latest_published_date": "2026-12-04"
@@ -1959,18 +1959,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 4.19,
+      "value": 4.24,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S176497116",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 52,
-    "latest_published_date": "2026-11-29"
+    "paper_count": 53,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "journal-of-business-and-technical-communication",
@@ -1996,15 +1996,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 4.82,
+      "value": 4.87,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S147855554",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 26,
     "latest_published_date": "2026-09-28"
@@ -2039,12 +2039,12 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S164618427",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 23,
-    "latest_published_date": "2026-11-16"
+    "paper_count": 24,
+    "latest_published_date": "2026-12-09"
   },
   {
     "id": "discourse-and-society",
@@ -2077,12 +2077,12 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S192935290",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 97,
-    "latest_published_date": "2026-11-29"
+    "paper_count": 101,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "discourse-context-and-media",
@@ -2108,15 +2108,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 3.49,
+      "value": 3.59,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S2764413953",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 55,
     "latest_published_date": "2026-12-01"
@@ -2144,15 +2144,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.97,
+      "value": 3.01,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S195343931",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 71,
     "latest_published_date": "2026-11-01"
@@ -2181,15 +2181,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.87,
+      "value": 5.9,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S2764971081",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 81,
     "latest_published_date": "2026-12-02"
@@ -2219,18 +2219,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.53,
+      "value": 2.54,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S49080740",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 26,
-    "latest_published_date": "2026-11-26"
+    "paper_count": 27,
+    "latest_published_date": "2026-12-08"
   },
   {
     "id": "global-media-and-communication",
@@ -2257,15 +2257,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.75,
+      "value": 2.81,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S121442443",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 35,
     "latest_published_date": "2026-10-26"
@@ -2294,18 +2294,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 3.2,
+      "value": 3.19,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S39920973",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 66,
-    "latest_published_date": "2026-11-26"
+    "paper_count": 71,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "chinese-journal-of-communication",
@@ -2332,18 +2332,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.37,
+      "value": 2.41,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S87403961",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 21,
-    "latest_published_date": "2026-12-05"
+    "paper_count": 23,
+    "latest_published_date": "2026-12-12"
   },
   {
     "id": "journal-of-intercultural-communication-research",
@@ -2375,9 +2375,9 @@
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S51642650",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 18,
     "latest_published_date": "2026-11-23"
@@ -2405,15 +2405,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 4.74,
+      "value": 4.78,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S174538591",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 117,
     "latest_published_date": "2026-11-01"
@@ -2443,18 +2443,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 5.48,
+      "value": 5.49,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S46576051",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 95,
-    "latest_published_date": "2026-12-07"
+    "paper_count": 101,
+    "latest_published_date": "2026-12-12"
   },
   {
     "id": "television-and-new-media",
@@ -2481,15 +2481,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 1.99,
+      "value": 2.03,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S35909690",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 42,
     "latest_published_date": "2026-11-13"
@@ -2519,18 +2519,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 3.14,
+      "value": 3.16,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S26978096",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 59,
-    "latest_published_date": "2026-12-04"
+    "paper_count": 66,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "journal-of-children-and-media",
@@ -2557,18 +2557,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 4.45,
+      "value": 4.6,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S199141608",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 40,
-    "latest_published_date": "2026-12-05"
+    "paper_count": 42,
+    "latest_published_date": "2026-12-10"
   },
   {
     "id": "popular-communication",
@@ -2595,18 +2595,18 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 1.09,
+      "value": 1.12,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S33064127",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
-    "paper_count": 24,
-    "latest_published_date": "2026-12-03"
+    "paper_count": 28,
+    "latest_published_date": "2026-12-14"
   },
   {
     "id": "communication-reports",
@@ -2632,15 +2632,15 @@
     "impact_metric": {
       "metric_id": "openalex-2yr-mean-citedness",
       "label": "OpenAlex 2-year mean citedness",
-      "value": 2.32,
+      "value": 2.36,
       "citation_year": 2025,
       "publication_years": [
         2023,
         2024
       ],
-      "retrieved_on": "2026-12-07",
+      "retrieved_on": "2026-12-15",
       "source_url": "https://openalex.org/S143032485",
-      "source_updated_at": "2026-12-07T21:04:08"
+      "source_updated_at": "2026-12-14T16:01:26"
     },
     "paper_count": 4,
     "latest_published_date": "2026-11-26"

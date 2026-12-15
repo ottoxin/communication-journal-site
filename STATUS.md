@@ -1,15 +1,15 @@
 # Collection Status
 
-Latest public snapshot: **2026-12-07**<br>
+Latest public snapshot: **2026-12-15**<br>
 Dataset status: **Degraded**
 
 | Measure | Value |
 |---|---:|
-| Public articles | 5616 |
-| Latest publication date | 2026-12-07 |
-| Active special-issue calls | 11 |
+| Public articles | 5714 |
+| Latest publication date | 2026-12-14 |
+| Active special-issue calls | 2 |
 | Upcoming calls | 9 |
-| Calls awaiting verification | 4 |
+| Calls awaiting verification | 13 |
 | Current priority-journal CFP audits | 0/12 |
 | Automated CFP sources | 4 |
 | Publisher-automated journals | 36/70 |
