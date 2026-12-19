@@ -652,9 +652,14 @@ def parse_tandf_api_records(
     journals_by_code: dict[str, JournalConfig] = {}
     for journal in journal_by_id.values():
         for url in (journal.homepage_url, journal.latest_articles_url):
-            match = re.search(r"/(?:journals|toc)/([a-z0-9]+)", urlsplit(url).path, flags=re.I)
+            parsed = urlsplit(url)
+            if parsed.hostname not in {"tandfonline.com", "www.tandfonline.com"}:
+                continue
+            match = re.search(r"/(?:journals|toc)/([a-z0-9]+)", parsed.path, flags=re.I)
             if match:
-                journals_by_code[re.sub(r"\d+$", "", match.group(1).lower())] = journal
+                code = re.sub(r"\d+$", "", match.group(1).lower())
+                if code:
+                    journals_by_code[code] = journal
 
     records: list[SpecialIssueRecord] = []
     seen_urls: set[str] = set()

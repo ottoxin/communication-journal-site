@@ -507,3 +507,20 @@ def test_active_tandf_source_requests_json_and_reports_publisher_failures(monkey
     assert errors[0]["source_id"] == source.id
     assert "503" in errors[0]["error"]
     assert source.id not in collector.authoritative_source_ids
+
+
+def test_tandf_missing_code_cannot_match_numeric_wiley_toc():
+    source = SpecialIssueSourceConfig(
+        id="tandf", journal_id="aggregator", label="Publisher", url="https://example.org",
+        source_type="tandf-api",
+    )
+    other = JournalConfig(
+        id="personal-relationships", title="Personal Relationships", issns=[],
+        latest_articles_url="https://onlinelibrary.wiley.com/toc/14756811/current",
+    )
+    entries = [{"link": "https://example.org/cartography", "special_issues": {
+        "_special_issues_title": ["Participatory Mapping"],
+        "_special_issues_deadline": ["1 September 2027"],
+        "_special_issues_journal_title": ["Cartography"],
+    }}]
+    assert not parse_tandf_api_records(entries, source, {other.id: other}, today=date(2026, 12, 19))
