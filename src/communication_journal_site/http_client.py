@@ -47,6 +47,8 @@ class HttpClient:
             "Accept-Language": "en-US,en;q=0.9",
         }
         host = (urlsplit(url).hostname or "").lower()
+        if host == "callforpapers.taylorandfrancis.com" and urlsplit(url).path.startswith("/wp-json/"):
+            headers = {"User-Agent": "communication-journal-site/0.1", "Accept": "application/json"}
         if host in {"journals.sagepub.com", "onlinelibrary.wiley.com"}:
             # Atypon uses this first-party cookie to distinguish a supported
             # non-JavaScript request from its empty "Cookie Absent" shell.

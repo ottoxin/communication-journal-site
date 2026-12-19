@@ -479,3 +479,31 @@ def test_manual_source_expires_when_its_review_date_passes() -> None:
 def test_special_issue_proposal_is_classified_separately() -> None:
     assert special_issue_opportunity_type("Call for Special Issue Proposals") == "special-issue-proposal"
     assert special_issue_opportunity_type("Special Issue: Audiences") == "call-for-papers"
+
+
+def test_active_tandf_source_requests_json_and_reports_publisher_failures(monkeypatch):
+    from urllib.error import HTTPError
+
+    from communication_journal_site.config import load_config
+    from communication_journal_site.http_client import HttpClient
+
+    config = load_config()
+    active = {s.id: s for s in config.special_issue_sources if s.active}
+    assert "jprr-emotional-turn-2026" not in active
+    source = active["tandf-special-issues-api"]
+    requests = []
+
+    def unavailable(request, timeout):
+        requests.append(request)
+        raise HTTPError(request.full_url, 503, "Unavailable", {}, None)
+
+    monkeypatch.setattr("communication_journal_site.http_client.urlopen", unavailable)
+    collector = SpecialIssueCollector(http_client=HttpClient(max_attempts=1))
+    records, errors = collector.collect([source], config.journal_by_id)
+    assert len(requests) == 1
+    assert requests[0].host == "callforpapers.taylorandfrancis.com"
+    assert requests[0].get_header("Accept") == "application/json"
+    assert not records
+    assert errors[0]["source_id"] == source.id
+    assert "503" in errors[0]["error"]
+    assert source.id not in collector.authoritative_source_ids

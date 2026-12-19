@@ -59,7 +59,7 @@ sources:
   - id: tandf-special-issues-api
     journal_id: aggregator-tandf
     label: Taylor and Francis special-issues API
-    url: https://think.taylorandfrancis.com/wp-json/wp/v2/special_issues
+    url: https://callforpapers.taylorandfrancis.com/wp-json/wp/v2/special_issues
     source_type: tandf-api
     active: true
   - id: communication-public-special-issue-proposals
@@ -85,7 +85,8 @@ sources:
     label: Journal of Public Relations Research emotional turn special issue
     url: https://think.taylorandfrancis.com/special_issues/the-emotional-turn-in-public-relations-theorizing/
     source_type: publisher-page
-    active: true
+    # Public entry closed 2026-11-06. The publisher removed this page.
+    active: false
   - id: cogitatio-media-communication-future-issues
     journal_id: media-and-communication
     label: Media and Communication future thematic issues

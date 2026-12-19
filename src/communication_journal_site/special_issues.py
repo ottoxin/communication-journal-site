@@ -454,6 +454,9 @@ class SpecialIssueCollector:
         # Publisher pages are auxiliary inputs. Keep their failure budget short
         # so blocked sites cannot dominate the weekly article collection.
         self.http_client = http_client or HttpClient(timeout=12, max_attempts=1)
+        # Each page of the publisher-wide feed can exceed 1 MB. Allow a
+        # single retry for transient failures without slowing other feeds.
+        self._tandf_client = http_client or HttpClient(timeout=30, max_attempts=2)
         self._rendered_fetcher = rendered_fetcher
         self.successful_source_ids: set[str] = set()
         self.authoritative_source_ids: set[str] = set()
@@ -615,7 +618,7 @@ class SpecialIssueCollector:
                 }
             )
             separator = "&" if "?" in source.url else "?"
-            response = self.http_client.get_text(f"{source.url}{separator}{query}")
+            response = self._tandf_client.get_text(f"{source.url}{separator}{query}")
             if total_pages is None and response.headers:
                 try:
                     total_pages = int(response.headers.get("x-wp-totalpages", ""))
