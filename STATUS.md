@@ -1,20 +1,20 @@
 # Collection Status
 
-Latest public snapshot: **2026-12-15**<br>
+Latest public snapshot: **2026-12-19**<br>
 Dataset status: **Degraded**
 
 | Measure | Value |
 |---|---:|
-| Public articles | 5714 |
-| Latest publication date | 2026-12-14 |
-| Active special-issue calls | 2 |
+| Public articles | 5758 |
+| Latest publication date | 2026-12-18 |
+| Active special-issue calls | 12 |
 | Upcoming calls | 9 |
-| Calls awaiting verification | 13 |
+| Calls awaiting verification | 3 |
 | Current priority-journal CFP audits | 0/12 |
-| Automated CFP sources | 4 |
+| Automated CFP sources | 3 |
 | Publisher-automated journals | 36/70 |
-| Failed CFP sources | 2 |
-| Last weekly run | partial |
+| Failed CFP sources | 0 |
+| Last weekly run | complete |
 
 [Browse the public data](data/public/README.md) · [Open the deployed monitor](https://communication-journal-monitor.ottoto.chatgpt.site/)
 

@@ -1,32 +1,25 @@
 {
-  "run_started_at": "2026-12-15T11:32:23.674935+00:00",
-  "retrieved": 13,
-  "stored": 13,
-  "marked_unverified": 0,
+  "run_started_at": "2026-12-19T09:18:58.804423+00:00",
+  "retrieved": 24,
+  "stored": 24,
+  "marked_unverified": 2,
   "successful_source_ids": [
     "cogitatio-media-communication-future-issues",
     "communication-public-special-issue-proposals",
     "elsevier-public-relations-review-null-findings",
     "ijoc-special-section-proposals",
-    "nca-calls"
+    "nca-calls",
+    "tandf-special-issues-api"
   ],
   "authoritative_source_ids": [
     "cogitatio-media-communication-future-issues",
     "communication-public-special-issue-proposals",
     "elsevier-public-relations-review-null-findings",
-    "ijoc-special-section-proposals"
+    "ijoc-special-section-proposals",
+    "tandf-special-issues-api"
   ],
   "empty_source_ids": [
     "nca-calls"
   ],
-  "errors": [
-    {
-      "source_id": "jprr-emotional-turn-2026",
-      "error": "Could not fetch https://think.taylorandfrancis.com/special_issues/the-emotional-turn-in-public-relations-theorizing/: HTTP Error 404: Not Found"
-    },
-    {
-      "source_id": "tandf-special-issues-api",
-      "error": "Could not fetch https://think.taylorandfrancis.com/wp-json/wp/v2/special_issues?per_page=100&page=1&_fields=id%2Cslug%2Clink%2Ctitle%2Cmeta%2Cspecial_issues: HTTP Error 404: Not Found"
-    }
-  ]
+  "errors": []
 }
