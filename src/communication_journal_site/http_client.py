@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import time
 from dataclasses import dataclass
+from http.client import IncompleteRead
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
@@ -66,7 +67,7 @@ class HttpClient:
                         content_type=content_type,
                         headers={key.lower(): value for key, value in response.headers.items()},
                     )
-            except (HTTPError, URLError, TimeoutError) as exc:
+            except (HTTPError, URLError, TimeoutError, ConnectionError, IncompleteRead) as exc:
                 last_error = exc
                 if attempt >= self.max_attempts:
                     break
